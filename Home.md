@@ -4,6 +4,12 @@ A collection of processes, patterns, and practices I've learned and want to refe
 
 ## Processes
 
+- [Organization Setup for Multi-Repo CI/CD](https://github.com/odomaf/references/wiki/Organization-Setup)
+
+### Authentication and Tokens
+
+- [PAT Instructions](https://github.com/odomaf/references/wiki/PAT-Instructions)
+- [Organization Setup for Multi-Repo CI/CD](https://github.com/odomaf/references/wiki/Organization-Setup)
 
 ### Application CI/CD
 
@@ -43,3 +49,5 @@ Use this process to publish wiki content from repository-managed markdown files 
 ---
 
 [Repository](https://github.com/odomaf/references)
+
+-test update for ci/cd verification
