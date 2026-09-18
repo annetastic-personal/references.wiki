@@ -7,12 +7,12 @@ This example shows how to roll back to a previous release for the `portfolio` pr
 ## Commands Used
 
 ```bash
-ls -lt /home/annetastic/portfolio/releases/
-ln -sfn /home/annetastic/portfolio/releases/release-YYYYMMDDHHMMSS /home/annetastic/portfolio/current
-ls -la /home/annetastic/portfolio/current
+ls -lt /home/<deploy-user>/portfolio/releases/
+ln -sfn /home/<deploy-user>/portfolio/releases/release-YYYYMMDDHHMMSS /home/<deploy-user>/portfolio/current
+ls -la /home/<deploy-user>/portfolio/current
 curl -I http://yourdomain.com
 # To roll forward again:
-ln -sfn /home/annetastic/portfolio/releases/release-YYYYMMDDHHMMSS /home/annetastic/portfolio/current
+ln -sfn /home/<deploy-user>/portfolio/releases/release-YYYYMMDDHHMMSS /home/<deploy-user>/portfolio/current
 ```
 
 ---
