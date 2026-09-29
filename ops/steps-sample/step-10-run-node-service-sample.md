@@ -34,25 +34,35 @@ EnvironmentFile=/var/www/ttgcollector/shared/.env
 WantedBy=multi-user.target
 ```
 
-## Install and Start
+> **Runs on:** the server — SSH in first, then create the file at the remote prompt.
+
+## Install and Enable
 
 ```bash
 sudo systemctl daemon-reload
-sudo systemctl enable --now ttgcollector
+sudo systemctl enable ttgcollector
 ```
 
+> **Runs on:** the server — SSH in first, then run at the remote prompt.
+
 ## Verify
+
+After the Step 11 deploy has started the service, confirm it is running:
 
 ```bash
 sudo systemctl status ttgcollector
 curl -I http://127.0.0.1:3001
 ```
 
+> **Runs on:** the server — SSH in first, then run at the remote prompt.
+
 ## Restart After Deploy
 
 ```bash
 sudo systemctl restart ttgcollector
 ```
+
+> **Runs on:** the server — SSH in first, then run at the remote prompt.
 
 ## Notes
 
@@ -63,4 +73,4 @@ sudo systemctl restart ttgcollector
 
 ---
 
-[← Back to Index](https://github.com/annetastic-personal/references/wiki/cicd-index) | [Next: Step 11 Sample →](https://github.com/annetastic-personal/references/wiki/step-11-service-environment-database-sample)
+[← Step 9 Sample](https://github.com/annetastic-personal/references/wiki/step-9-service-environment-database-sample) | [← Back to Index](https://github.com/annetastic-personal/references/wiki/cicd-index) | [Next: Step 11 Sample →](https://github.com/annetastic-personal/references/wiki/step-11-deploy-and-verify-sample)
